@@ -1,0 +1,9 @@
+<div>
+  <app-admin-navbar *ngIf="isRestaurantOwner && !isLoginOrRegister"></app-admin-navbar>
+
+  <app-navbar *ngIf="!isRestaurantOwner && !isLoginOrRegister"></app-navbar>
+
+  <router-outlet></router-outlet>
+
+  <app-footer *ngIf="!isLoginOrRegister && !isAdminRoute && !(isRestaurantOwner && isUserSpaceRoute)"></app-footer>
+</div>
