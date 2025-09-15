@@ -24,8 +24,8 @@ Se trata de una aplicación web completa para gestión de pedidos en restaurante
 ## 🚀 Funcionalidades
 
 - Pedidos desde la mesa. 
-- Pago desde la aplicación, cerrando la sesión de la mesa.  
-- Gestión de menú).  
+- Pago desde la aplicación.  
+- Gestión de menú.  
 - Integración de bases de datos MySQL.  
 
 ---
