@@ -35,7 +35,7 @@ Se trata de una aplicación web completa para gestión de pedidos en restaurante
 
 La versión actual en este repositorio es **la primera versión funcional** de la aplicación, que permite ver cómo funciona el sistema de pedidos.  
 
-A día de hoy, estoy trabajando **desde cero en una nueva versión** del proyecto, aplicando:  
+A día de hoy, estoy trabajando **desde cero en una nueva versión** del proyecto en un repositorio privado, aplicando:  
 - Arquitectura hexagonal  
 - Monolito modular  
 - Buenas prácticas de desarrollo  
